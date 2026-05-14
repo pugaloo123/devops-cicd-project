@@ -4,17 +4,17 @@ FastAPI Todo API with fully automated CI/CD pipeline.
 
 ![CI Pipeline](https://github.com/pugaloo123/devops-cicd-project/actions/workflows/ci.yml/badge.svg)
 
-## 🏗️ Architecture
+## 🏗️ Архитектура
 GitHub Push → GitHub Actions → Tests → Docker Build → Render.com
 
-## 🛠️ Tech Stack
+## 🛠️ Технологии
 
 - **FastAPI** — REST API
 - **Docker** — containerization
 - **GitHub Actions** — CI/CD pipeline
 - **Render.com** — cloud deployment
 
-## 🚀 Quick Start
+## 🚀 Быстрый старт
 
 Clone and run locally:
 
@@ -32,7 +32,7 @@ docker build -t devops-cicd-project:v1 .
 docker run -p 8000:8000 devops-cicd-project:v1
 ```
 
-## 📡 API Endpoints
+##  Эндпоинты
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -40,11 +40,11 @@ docker run -p 8000:8000 devops-cicd-project:v1
 | GET | `/todos` | Get all todos |
 | POST | `/todos` | Create a todo |
 
-## 🔗 Live Demo
+##  Сайт демо
 
 [https://devops-cicd-project-ww0v.onrender.com](https://devops-cicd-project-ww0v.onrender.com)
 
-## ✅ Running Tests
+##  Запуск тестов
 
 ```bash
 pytest -v
